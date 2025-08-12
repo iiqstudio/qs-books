@@ -1,0 +1,557 @@
+[
+ {
+  "topic_id": 1,
+  "topc_name": "Friendship",
+  "topic_questions": [
+   {
+    "q_id": 1,
+    "question": "How to maintain friendship over the years?"
+   },
+   {
+    "q_id": 2,
+    "question": "What does the Bible say about true friendship?"
+   },
+   {
+    "q_id": 3,
+    "question": "How can forgiveness strengthen a friendship?"
+   },
+   {
+    "q_id": 4,
+    "question": "What are the qualities of a good friend according to the Bible?"
+   },
+   {
+    "q_id": 5,
+    "question": "How to handle conflicts in a friendship biblically?"
+   },
+   {
+    "q_id": 6,
+    "question": "What role does honesty play in a biblical friendship?"
+   },
+   {
+    "q_id": 7,
+    "question": "How can prayer improve a friendship?"
+   },
+   {
+    "q_id": 8,
+    "question": "What are some biblical examples of strong friendships?"
+   },
+   {
+    "q_id": 9,
+    "question": "How can we support our friends during difficult times according to the Bible?"
+   },
+   {
+    "q_id": 10,
+    "question": "How to be a good friend to someone who is not a Christian?"
+   }
+  ]
+ },
+ {
+  "topic_id": 2,
+  "topc_name": "Faith",
+  "topic_questions": [
+   {
+    "q_id": 1,
+    "question": "What is faith according to the Bible?"
+   },
+   {
+    "q_id": 2,
+    "question": "How can we strengthen our faith?"
+   },
+   {
+    "q_id": 3,
+    "question": "What does it mean to live by faith?"
+   },
+   {
+    "q_id": 4,
+    "question": "How does faith impact our daily lives?"
+   },
+   {
+    "q_id": 5,
+    "question": "What are some examples of strong faith in the Bible?"
+   },
+   {
+    "q_id": 6,
+    "question": "How can we keep our faith during hard times?"
+   },
+   {
+    "q_id": 7,
+    "question": "What is the relationship between faith and works?"
+   },
+   {
+    "q_id": 8,
+    "question": "How can we share our faith with others?"
+   },
+   {
+    "q_id": 9,
+    "question": "What are some misconceptions about faith?"
+   },
+   {
+    "q_id": 10,
+    "question": "How can prayer strengthen our faith?"
+   }
+  ]
+ },
+ {
+  "topic_id": 3,
+  "topc_name": "Love",
+  "topic_questions": [
+   {
+    "q_id": 1,
+    "question": "What is the biblical definition of love?"
+   },
+   {
+    "q_id": 2,
+    "question": "How can we show love to others?"
+   },
+   {
+    "q_id": 3,
+    "question": "What does the Bible say about loving our enemies?"
+   },
+   {
+    "q_id": 4,
+    "question": "How can we love ourselves according to the Bible?"
+   },
+   {
+    "q_id": 5,
+    "question": "What is the importance of love in the Christian faith?"
+   },
+   {
+    "q_id": 6,
+    "question": "How does God demonstrate His love for us?"
+   },
+   {
+    "q_id": 7,
+    "question": "What are some practical ways to love our neighbors?"
+   },
+   {
+    "q_id": 8,
+    "question": "How can love transform relationships?"
+   },
+   {
+    "q_id": 9,
+    "question": "What is the difference between love and lust according to the Bible?"
+   },
+   {
+    "q_id": 10,
+    "question": "How can we teach our children about biblical love?"
+   }
+  ]
+ },
+ {
+  "topic_id": 4,
+  "topc_name": "Prayer",
+  "topic_questions": [
+   {
+    "q_id": 1,
+    "question": "How should we pray according to the Bible?"
+   },
+   {
+    "q_id": 2,
+    "question": "What is the importance of prayer in a Christian's life?"
+   },
+   {
+    "q_id": 3,
+    "question": "How can we develop a consistent prayer life?"
+   },
+   {
+    "q_id": 4,
+    "question": "What are some examples of powerful prayers in the Bible?"
+   },
+   {
+    "q_id": 5,
+    "question": "How can prayer help us in times of trouble?"
+   },
+   {
+    "q_id": 6,
+    "question": "What does the Bible say about praying for others?"
+   },
+   {
+    "q_id": 7,
+    "question": "How can we listen to God during prayer?"
+   },
+   {
+    "q_id": 8,
+    "question": "What role does faith play in prayer?"
+   },
+   {
+    "q_id": 9,
+    "question": "How can we teach our children to pray?"
+   },
+   {
+    "q_id": 10,
+    "question": "What are the benefits of praying together with others?"
+   }
+  ]
+ },
+ {
+  "topic_id": 5,
+  "topc_name": "Forgiveness",
+  "topic_questions": [
+   {
+    "q_id": 1,
+    "question": "What does the Bible say about forgiveness?"
+   },
+   {
+    "q_id": 2,
+    "question": "How can we forgive those who have hurt us?"
+   },
+   {
+    "q_id": 3,
+    "question": "What is the importance of forgiveness in the Christian faith?"
+   },
+   {
+    "q_id": 4,
+    "question": "How does forgiveness benefit us?"
+   },
+   {
+    "q_id": 5,
+    "question": "What are some examples of forgiveness in the Bible?"
+   },
+   {
+    "q_id": 6,
+    "question": "How can we seek forgiveness from others?"
+   },
+   {
+    "q_id": 7,
+    "question": "What is the difference between forgiveness and reconciliation?"
+   },
+   {
+    "q_id": 8,
+    "question": "How can we forgive ourselves according to the Bible?"
+   },
+   {
+    "q_id": 9,
+    "question": "What does Jesus teach about forgiveness?"
+   },
+   {
+    "q_id": 10,
+    "question": "How can forgiveness restore relationships?"
+   }
+  ]
+ },
+ {
+  "topic_id": 6,
+  "topc_name": "Hope",
+  "topic_questions": [
+   {
+    "q_id": 1,
+    "question": "What is the biblical definition of hope?"
+   },
+   {
+    "q_id": 2,
+    "question": "How can we find hope in difficult times?"
+   },
+   {
+    "q_id": 3,
+    "question": "What are some examples of hope in the Bible?"
+   },
+   {
+    "q_id": 4,
+    "question": "How can we share hope with others?"
+   },
+   {
+    "q_id": 5,
+    "question": "What is the difference between hope and faith?"
+   },
+   {
+    "q_id": 6,
+    "question": "How does hope influence our actions?"
+   },
+   {
+    "q_id": 7,
+    "question": "What role does hope play in the Christian life?"
+   },
+   {
+    "q_id": 8,
+    "question": "How can we maintain hope during long-term struggles?"
+   },
+   {
+    "q_id": 9,
+    "question": "What does the Bible say about eternal hope?"
+   },
+   {
+    "q_id": 10,
+    "question": "How can hope impact our mental and emotional health?"
+   }
+  ]
+ },
+ {
+  "topic_id": 7,
+  "topc_name": "Service",
+  "topic_questions": [
+   {
+    "q_id": 1,
+    "question": "What does the Bible say about serving others?"
+   },
+   {
+    "q_id": 2,
+    "question": "How can we serve our community?"
+   },
+   {
+    "q_id": 3,
+    "question": "What are some examples of service in the Bible?"
+   },
+   {
+    "q_id": 4,
+    "question": "How can we develop a heart for service?"
+   },
+   {
+    "q_id": 5,
+    "question": "What is the relationship between service and love?"
+   },
+   {
+    "q_id": 6,
+    "question": "How can we serve others without expecting anything in return?"
+   },
+   {
+    "q_id": 7,
+    "question": "What are the benefits of serving others?"
+   },
+   {
+    "q_id": 8,
+    "question": "How can we find opportunities to serve within our church?"
+   },
+   {
+    "q_id": 9,
+    "question": "How does serving others strengthen our faith?"
+   },
+   {
+    "q_id": 10,
+    "question": "What does Jesus teach about service?"
+   }
+  ]
+ },
+ {
+  "topic_id": 8,
+  "topc_name": "Wisdom",
+
+
+  "topic_questions": [
+   {
+    "q_id": 1,
+    "question": "What is wisdom according to the Bible?"
+   },
+   {
+    "q_id": 2,
+    "question": "How can we seek wisdom from God?"
+   },
+   {
+    "q_id": 3,
+    "question": "What are some examples of wisdom in the Bible?"
+   },
+   {
+    "q_id": 4,
+    "question": "How can we apply biblical wisdom to our daily lives?"
+   },
+   {
+    "q_id": 5,
+    "question": "What is the difference between knowledge and wisdom?"
+   },
+   {
+    "q_id": 6,
+    "question": "How can we teach wisdom to our children?"
+   },
+   {
+    "q_id": 7,
+    "question": "What are the benefits of living a wise life?"
+   },
+   {
+    "q_id": 8,
+    "question": "How does wisdom impact our decision-making?"
+   },
+   {
+    "q_id": 9,
+    "question": "What does the Bible say about the fear of the Lord being the beginning of wisdom?"
+   },
+   {
+    "q_id": 10,
+    "question": "How can we discern wise counsel from others?"
+   }
+  ]
+ },
+ {
+  "topic_id": 9,
+  "topc_name": "Salvation",
+  "topic_questions": [
+   {
+    "q_id": 1,
+    "question": "What is salvation according to the Bible?"
+   },
+   {
+    "q_id": 2,
+    "question": "How can we receive salvation?"
+   },
+   {
+    "q_id": 3,
+    "question": "What does it mean to be saved?"
+   },
+   {
+    "q_id": 4,
+    "question": "What are the steps to salvation?"
+   },
+   {
+    "q_id": 5,
+    "question": "What does the Bible say about eternal life?"
+   },
+   {
+    "q_id": 6,
+    "question": "How can we share the message of salvation with others?"
+   },
+   {
+    "q_id": 7,
+    "question": "What is the role of grace in salvation?"
+   },
+   {
+    "q_id": 8,
+    "question": "What does it mean to have faith in Jesus for salvation?"
+   },
+   {
+    "q_id": 9,
+    "question": "How can we be assured of our salvation?"
+   },
+   {
+    "q_id": 10,
+    "question": "What are some common misconceptions about salvation?"
+   }
+  ]
+ },
+ {
+  "topic_id": 10,
+  "topc_name": "Obedience",
+  "topic_questions": [
+   {
+    "q_id": 1,
+    "question": "What does the Bible say about obedience to God?"
+   },
+   {
+    "q_id": 2,
+    "question": "How can we develop a heart of obedience?"
+   },
+   {
+    "q_id": 3,
+    "question": "What are the blessings of obedience according to the Bible?"
+   },
+   {
+    "q_id": 4,
+    "question": "How can we obey God in our daily lives?"
+   },
+   {
+    "q_id": 5,
+    "question": "What are some examples of obedience in the Bible?"
+   },
+   {
+    "q_id": 6,
+    "question": "How can we teach our children about obedience to God?"
+   },
+   {
+    "q_id": 7,
+    "question": "What is the relationship between obedience and faith?"
+   },
+   {
+    "q_id": 8,
+    "question": "How can we overcome challenges to obedience?"
+   },
+   {
+    "q_id": 9,
+    "question": "What does Jesus teach about obedience?"
+   },
+   {
+    "q_id": 10,
+    "question": "How can obedience to God transform our lives?"
+   }
+  ]
+ },
+
+ {
+  "topic_id": 11,
+  "topc_name": "Money",
+  "topic_questions": [
+   {
+    "q_id": 1,
+    "question": "What does the Bible say about money?"
+   },
+   {
+    "q_id": 2,
+    "question": "How should Christians manage their finances?"
+   },
+   {
+    "q_id": 3,
+    "question": "What is the biblical view on wealth and poverty?"
+   },
+   {
+    "q_id": 4,
+    "question": "How can we use money to honor God?"
+   },
+   {
+    "q_id": 5,
+    "question": "What are some examples of financial stewardship in the Bible?"
+   },
+   {
+    "q_id": 6,
+    "question": "How can we avoid the love of money?"
+   },
+   {
+    "q_id": 7,
+    "question": "What does the Bible say about debt?"
+   },
+   {
+    "q_id": 8,
+    "question": "How can we practice generosity according to the Bible?"
+   },
+   {
+    "q_id": 9,
+    "question": "What role does tithing play in a Christian's life?"
+   },
+   {
+    "q_id": 10,
+    "question": "How can we teach our children about biblical financial principles?"
+   }
+  ]
+ },
+ {
+  "topic_id": 12,
+  "topc_name": "Relationship",
+  "topic_questions": [
+   {
+    "q_id": 1,
+    "question": "What does the Bible say about relationships?"
+   },
+   {
+    "q_id": 2,
+    "question": "How can we build strong, healthy relationships?"
+   },
+   {
+    "q_id": 3,
+    "question": "What are the biblical principles for marriage?"
+   },
+   {
+    "q_id": 4,
+    "question": "How can we resolve conflicts in relationships biblically?"
+   },
+   {
+    "q_id": 5,
+    "question": "What does the Bible say about love and commitment?"
+   },
+   {
+    "q_id": 6,
+    "question": "How can we develop godly friendships?"
+   },
+   {
+    "q_id": 7,
+    "question": "What role does forgiveness play in relationships?"
+   },
+   {
+    "q_id": 8,
+    "question": "How can we honor God in our romantic relationships?"
+   },
+   {
+    "q_id": 9,
+    "question": "What does the Bible teach about family relationships?"
+   },
+   {
+    "q_id": 10,
+    "question": "How can we support our partners spiritually?"
+   }
+  ]
+ }
+]

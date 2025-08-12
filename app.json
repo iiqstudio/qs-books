@@ -1,0 +1,10 @@
+{
+  "name": "QsBooks",
+  "displayName": "AI Holy Bible",
+  "application_id": "offline.bible.ai.church.catholic.kjv.niv.audio.verse",
+  "android_sign": true,
+  "app_version_name": "0.0.23",
+  "android_version_code": 23,
+  "apk_name": "HolyBooksAi.0.0.23.signed.serverProd.apk",
+  "aab_name": "HolyBooksAi.0.0.23.unsigned.serverProd.aab"
+}
